@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#d4d0c5" />
+    <title>Life Battery</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='16' width='48' height='32' rx='6' fill='%23c7c7c1' stroke='%23262724' stroke-width='4'/%3E%3Crect x='16' y='24' width='20' height='16' rx='2' fill='%23565852'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="device" aria-label="Life Battery">
+        <div class="screen">
+          <h1>life battery</h1>
+
+          <div class="battery-section">
+            <div class="scale" aria-hidden="true">
+              <span>0%</span>
+              <span>100%</span>
+            </div>
+            <div class="battery" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Vida vivida">
+              <div class="battery-fill"></div>
+            </div>
+          </div>
+
+          <div class="result">
+            <output id="percentage" aria-live="polite">26.01%</output>
+            <p>LIVED</p>
+          </div>
+
+          <time id="today" datetime="">30 december 2026</time>
+        </div>
+      </section>
+
+      <details class="settings">
+        <summary>Personalizar</summary>
+        <form id="settings-form">
+          <label>
+            Fecha de nacimiento
+            <input id="birth-date" name="birthDate" type="date" required />
+          </label>
+          <label>
+            Esperanza de vida
+            <span class="input-with-unit">
+              <input id="lifespan" name="lifespan" type="number" min="1" max="150" step="0.1" required />
+              <span>años</span>
+            </span>
+          </label>
+          <button type="submit">Guardar</button>
+        </form>
+      </details>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
