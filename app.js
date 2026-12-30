@@ -62,11 +62,11 @@ function calculate(settings, date) {
 
 function formatDate(date) {
   const months = [
-    "january", "february", "march", "april", "may", "june",
-    "july", "august", "september", "october", "november", "december",
+    "enero", "febrero", "marzo", "abril", "mayo", "junio",
+    "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre",
   ];
   const parts = dateParts(date);
-  return `${parts.day} ${months[parts.month - 1]} ${parts.year}`;
+  return `${parts.day} de ${months[parts.month - 1]} de ${parts.year}`;
 }
 
 function render() {

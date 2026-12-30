@@ -1,4 +1,4 @@
-name: Deploy Life Battery to Pages
+name: Publicar Batería de vida en Pages
 
 on:
   push:
